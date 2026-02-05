@@ -1,0 +1,4 @@
+12345,John,Doe,1100
+23456,Jennifer,Rodriguez,1500
+34567,Bryan,Smith,1500
+45678,Julie,Ramirez,900
