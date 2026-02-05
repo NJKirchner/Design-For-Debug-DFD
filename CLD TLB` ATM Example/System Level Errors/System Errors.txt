@@ -1,0 +1,256 @@
+Date/Time:
+9/30/2021 10:50:12 PM
+
+Error Information:
+Current State:
+Menu : Withdraw
+
+Completed Actions:
+
+
+Action Causing Error:
+Default
+
+Remaining Actions:
+PRIEXE :: Update Display
+Change State
+
+Destination State:
+Menu : Home
+
+Call Chain:
+CLD ATM`.lvlib
+>>CLD ATM` TLB`.lvclass
+>>CLD ATM` MAIN - App.vi
+DEVELOPER ERROR
+>>
+Improper Action Requested
+================
+Action {PRIEXE 
+>> Remove  Funds} does not exist within this architecture
+
+Check for spelling and case errors.
+
+
+Complete call chain
+>>
+     CLD ATM`.lvlib
+>>CLD ATM` TLB`.lvclass
+>>CLD ATM` MAIN - App.vi
+
+Error Code:
+538601
+
+==========Date/Time:
+9/30/2021 10:49:38 PM
+
+Error Information:
+Current State:
+Menu : Withdraw
+
+Completed Actions:
+
+
+Action Causing Error:
+Default
+
+Remaining Actions:
+PRIEXE :: Update Display
+Change State
+
+Destination State:
+Menu : Home
+
+Call Chain:
+CLD ATM`.lvlib
+>>CLD ATM` TLB`.lvclass
+>>CLD ATM` MAIN - App.vi
+DEVELOPER ERROR
+>>
+Improper Action Requested
+================
+Action {PRIEXE 
+>> Remove  Funds} does not exist within this architecture
+
+Check for spelling and case errors.
+
+
+Complete call chain
+>>
+     CLD ATM`.lvlib
+>>CLD ATM` TLB`.lvclass
+>>CLD ATM` MAIN - App.vi
+
+Error Code:
+538601
+
+==========Date/Time:
+9/30/2021 10:36:08 PM
+
+Error Information:
+Current State:
+Menu : Home
+
+Completed Actions:
+
+
+Action Causing Error:
+Default
+
+Remaining Actions:
+PRIEXE : Display Withdraw
+PRIEXE :: Update Display
+
+Destination State:
+Menu : Home
+
+Call Chain:
+CLD ATM`.lvlib
+>>CLD ATM` TLB`.lvclass
+>>CLD ATM` MAIN - App.vi
+DEVELOPER ERROR
+>>
+Improper Action Requested
+================
+Action {PRIEXE 
+>> Withdraw} does not exist within this architecture
+
+Check for spelling and case errors.
+
+
+Complete call chain
+>>
+     CLD ATM`.lvlib
+>>CLD ATM` TLB`.lvclass
+>>CLD ATM` MAIN - App.vi
+
+Error Code:
+538601
+
+==========Date/Time:
+9/30/2021 8:41:02 PM
+
+Error Information:
+Current State:
+Validating
+
+Completed Actions:
+
+
+Action Causing Error:
+Default
+
+Remaining Actions:
+None
+
+Destination State:
+Validating
+
+Call Chain:
+CLD ATM`.lvlib
+>>CLD ATM` TLB`.lvclass
+>>CLD ATM` MAIN - App.vi
+DEVELOPER ERROR
+>>
+Improper Action Requested
+================
+Action {PRIEXE 
+>> Validate Account } does not exist within this architecture
+
+Check for spelling and case errors.
+
+
+Complete call chain
+>>
+     CLD ATM`.lvlib
+>>CLD ATM` TLB`.lvclass
+>>CLD ATM` MAIN - App.vi
+
+Error Code:
+538601
+
+==========Date/Time:
+9/30/2021 8:40:09 PM
+
+Error Information:
+Current State:
+Card Inserted
+
+Completed Actions:
+
+
+Action Causing Error:
+Default
+
+Remaining Actions:
+Change State
+
+Destination State:
+Validating
+
+Call Chain:
+CLD ATM`.lvlib
+>>CLD ATM` TLB`.lvclass
+>>CLD ATM` MAIN - App.vi
+DEVELOPER ERROR
+>>
+Improper Action Requested
+================
+Action {PRIEXE 
+>> Validate Account } does not exist within this architecture
+
+Check for spelling and case errors.
+
+
+Complete call chain
+>>
+     CLD ATM`.lvlib
+>>CLD ATM` TLB`.lvclass
+>>CLD ATM` MAIN - App.vi
+
+Error Code:
+538601
+
+==========Date/Time:
+9/30/2021 8:37:09 PM
+
+Error Information:
+Current State:
+Card Inserted
+
+Completed Actions:
+
+
+Action Causing Error:
+Default
+
+Remaining Actions:
+Change State
+
+Destination State:
+Validating
+
+Call Chain:
+CLD ATM`.lvlib
+>>CLD ATM` TLB`.lvclass
+>>CLD ATM` MAIN - App.vi
+DEVELOPER ERROR
+>>
+Improper Action Requested
+================
+Action {PRIEXE 
+>> Validate Account } does not exist within this architecture
+
+Check for spelling and case errors.
+
+
+Complete call chain
+>>
+     CLD ATM`.lvlib
+>>CLD ATM` TLB`.lvclass
+>>CLD ATM` MAIN - App.vi
+
+Error Code:
+538601
+
+==========

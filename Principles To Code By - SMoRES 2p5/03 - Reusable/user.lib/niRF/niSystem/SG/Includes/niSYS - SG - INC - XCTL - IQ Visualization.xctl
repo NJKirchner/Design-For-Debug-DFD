@@ -1,0 +1,26 @@
+﻿<?xml version='1.0' encoding='UTF-8'?>
+<XControl LVVersion="13008000">
+	<Property Name="NI.Lib.HelpPath" Type="Str"></Property>
+	<Property Name="NI.Lib.Icon" Type="Bin">%Q#!!!!!!!)!"1!&amp;!!!-!%!!!@````]!!!!"!!%!!!+@!!!*Q(C=T:7`&lt;B."%)&gt;`)!I+J-AP1*",N^-CU&lt;CHM6^B?!!+2[)AJ6^B8I$#4R"B#@%!UV.:IC;225@HY^NF9Q=3X[7!C&amp;X0`@H.\-RXOXNHK&lt;;HUB.V1_VZ&lt;\O08`SE=K&gt;W`N.@R*NW@&lt;T&lt;LZKQHP&lt;_7T%NS8\]N8#)VM&amp;@URXYJ'PR8M`8\R^I?M!W5,#&lt;F(9UI,CFS?R91&amp;@&gt;`@Z*PX]S\*]&gt;^2-QI_VWR`S`HH^HRQ.+W^FQ10_K$19]\+I0NP0"4&gt;KX:U`/J&gt;00UKOPN_U5/`F/U"HW5P7FV&lt;-\%"\6R=%3#]QRKR06*8KC*XKC*XKC"XKA"XKA"XKA/\KD/\KD/\KDMSC&gt;I2O[I2O[I&gt;?/,H3B#RWEJ(B3+%G;*%C#16&amp;S3(A3HI1HY?&amp;7#5`#E`!E0!E0)5JY%J[%*_&amp;*?"CGB#@B38A3HI3(6*5E;U?(*_%BP1+?A#@A#8A#(EIKY!E!AG*"YC!*'!K=Q58!%`!%0&amp;QKY!FY!J[!*_$"L9!HY!FY!J[!BS&amp;V6K,3F)Y/$WHE]$A]$I`$Y`#17A[0Q_0Q/$Q/$_8E]$A]$I24U%E/AJR"4I"TY`!Y0*TE]$A]$I`$Y`$AKCPE&gt;79+4?HI]"A]"I`"9`!90/5^.(A-(I0(Y$&amp;Y3#O$R_!R?!Q?AY&gt;3-HA-(I0(!$'+5F\FJ49''E''90$QK\P&amp;[CJ&amp;*&lt;(;J&lt;:ZV4;FWG:4WU2KGU.NU&gt;575WW2V#:@&lt;6,6*ENN%N1?4AV;$5;NC.LA%KANRQWWRF&lt;9%FNA=WS+D&lt;&amp;2'@K8!\@&lt;L4;&lt;D&gt;&lt;LN6;LF:&lt;,J2;,B?&lt;TO;&lt;4K=&lt;DM5;DU@YT])+_`S$]`FW[/HP@8;Y`92^?@VN``((Z&lt;P8F[O,NGX`]8`I@@"PV7$@T-E=`!=V/HUM!!!!!</Property>
+	<Property Name="NI.Lib.LocalName" Type="Str">IQ Visualization (small)</Property>
+	<Property Name="NI.Lib.SourceVersion" Type="Int">318799872</Property>
+	<Property Name="NI.Lib.Version" Type="Str">1.0.0.0</Property>
+	<Property Name="NI.SortType" Type="Int">3</Property>
+	<Property Name="NI.XClass.Flags" Type="Int">0</Property>
+	<Property Name="NI.XItem.DeclaredLeakProof" Type="Bool">false</Property>
+	<Property Name="NI.XItem.Express" Type="Bool">false</Property>
+	<Property Name="NI.XItem.Name" Type="Str">XControl 1</Property>
+	<Property Name="NI.XItem.SupportsFatalErrorOut" Type="Bool">false</Property>
+	<Item Name="niSYS - SG - INC - XCTL - IQVisData.ctl" Type="Ability VI" URL="../niSYS - SG - INC - XCTL - IQVisData.ctl">
+		<Property Name="NI.XItem.Name" Type="Str">Data</Property>
+	</Item>
+	<Item Name="niSYS - SG - INC - XCTL - IQVis.ctl" Type="Ability VI" URL="../niSYS - SG - INC - XCTL - IQVis.ctl">
+		<Property Name="NI.XItem.Name" Type="Str">State</Property>
+	</Item>
+	<Item Name="niSYS - SG - INC - XCTL - IQVisState.vi" Type="Ability VI" URL="../niSYS - SG - INC - XCTL - IQVisState.vi">
+		<Property Name="NI.XItem.Name" Type="Str">Facade</Property>
+	</Item>
+	<Item Name="niSYS - SG - INC - XCTL - IQVisInit.vi" Type="Ability VI" URL="../niSYS - SG - INC - XCTL - IQVisInit.vi">
+		<Property Name="NI.XItem.Name" Type="Str">Init</Property>
+	</Item>
+</XControl>

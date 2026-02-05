@@ -1,0 +1,27 @@
+﻿<?xml version='1.0' encoding='UTF-8'?>
+<XControl LVVersion="20008000">
+	<Property Name="NI.Lib.Description" Type="Str">Provides a list-box interface to select the page of a tab control</Property>
+	<Property Name="NI.Lib.HelpPath" Type="Str"></Property>
+	<Property Name="NI.Lib.Icon" Type="Bin">)!#!!!!!!!)!"1!&amp;!!!-!%!!!@````]!!!!"!!%!!!,=!!!*Q(C=T:5`&lt;F."%)&gt;`7#"2RF*)B&amp;")=*NSGF$2_!!535=^*U"SGX1J#61D=9,=!,HB!./!UFL+#3Q[ODS_NV\`CY-&gt;F"4M?PTW`7:HZP0O:C/6^FR[KG:4/VT&lt;\O%P/3&lt;76'UC.D6_Y6G'BY@TQ6RP&amp;O*8YWK_3N/MCW_G,"0&lt;R,_B[?&amp;NHOPOD,&gt;KL5RITM\%JTK;UJ@]?*ER66&gt;+.,.HK8*'8Q)BHKZJXG&lt;":PH&lt;T^2`?XE7]K_AT`H0`OYPPW[&gt;@V0_EG"&gt;`58_@]_`S&lt;_]PY^^@"\=4D=?]FOQ_\_`;``8!@92/_+^O;ZW=R^&lt;28AS/::.EVBADJH;EEWC*XKC*XKC*XKA"XKA"XKA"\KD/\KD/\KD/\KB'\KB'\KBW`4P"6XI1J?6&lt;5O+*Y73J%G#:$)I3LY3HI1HY5FY?&amp;8#E`!E0!F0QM-5*4Q*4]+4]#1]B#HB38A3HI1HY3&amp;6)=H3U?&amp;*?%CPA#@A#8A#HI#(EAJY!I#A7*!Y3!+'!G=Q#(A#HI#(I1+?A#@A#8A#(NQ+?!+?A#@A#8A)+;M3B;&lt;N[0#12A[0Q_0Q/$Q/$[HF]$A]$I`$Y`"14A[0Q_.!/!7&gt;Z#$)#8)G/#]/D]0$1Q[0Q_0Q/$Q/$[[S1VZ7JK6J/TI]"I`"9`!90!90+74Q'$Q'D]&amp;D]*"7"I`"9`!90!90J74Q'$Q'DQ&amp;C&amp;+7]D'2'I$(*%!Q?0O7U7.GF+#27OF10L_KB6$VMKI&gt;)^8#I&lt;LLK:KJOEOLCKS[K[G+J,I,KDV/&amp;6I62,;);X%\5G/]2.M1OM8.MA*VA@;S(&gt;&gt;P12ZYY(I]V'IUU(!ZV?8GJ]`.T$19$H:S=K.`PK^@LK&gt;PNTK["!`LM1JD=3[?-7`PW&gt;?`(R?=XX=]@8FZ]_@G-Z^N2K^^V,_V^/N&lt;O_S.N\4&lt;8,\:\"TN8\W[WNN8:OV*HZVC&gt;&gt;PQ+?XUV'&lt;&gt;W^\XU0^S.[CT^SW;.`A#!,'7)!!!!!!</Property>
+	<Property Name="NI.Lib.SourceVersion" Type="Int">536903680</Property>
+	<Property Name="NI.Lib.Version" Type="Str">1.0.0.0</Property>
+	<Property Name="NI.SortType" Type="Int">3</Property>
+	<Property Name="NI.XClass.Flags" Type="Int">0</Property>
+	<Property Name="NI.XItem.DeclaredLeakProof" Type="Bool">false</Property>
+	<Property Name="NI.XItem.Express" Type="Bool">false</Property>
+	<Property Name="NI.XItem.Name" Type="Str">XControl 1</Property>
+	<Property Name="NI.XItem.SupportsFatalErrorOut" Type="Bool">false</Property>
+	<Item Name="Data.ctl" Type="Ability VI" URL="../Data.ctl">
+		<Property Name="NI.XItem.Name" Type="Str">Data</Property>
+	</Item>
+	<Item Name="State.ctl" Type="Ability VI" URL="../State.ctl">
+		<Property Name="NI.XItem.Name" Type="Str">State</Property>
+	</Item>
+	<Item Name="Facade.vi" Type="Ability VI" URL="../Facade.vi">
+		<Property Name="NI.XItem.Name" Type="Str">Facade</Property>
+	</Item>
+	<Item Name="Init.vi" Type="Ability VI" URL="../Init.vi">
+		<Property Name="NI.XItem.Name" Type="Str">Init</Property>
+	</Item>
+	<Item Name="Link To Tab.vi" Type="VI" URL="../Link To Tab.vi"/>
+</XControl>
